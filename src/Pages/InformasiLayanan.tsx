@@ -112,8 +112,7 @@ const InformasiLayanan = () => {
             Informasi Layanan BPJS Kesehatan
           </h1>
           <p className="text-sm text-slate-500 mt-1">
-            Kumpulan panduan video resmi penggunaan fitur layanan digital BPJS
-            Kesehatan.
+            Berisikan Informasi Layanan BPJS
           </p>
         </div>
 
