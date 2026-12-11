@@ -35,7 +35,7 @@ export default function Beranda() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between h-20">
             {/* Logo Brand */}
-            <img src="https://blob.cloudcomputing.id/images/31c9654d-103f-48e3-b12b-50a8ce16543c/logo-bpjs-kesehatan-l.jpg" className="object-cover h-10 w-10" alt="Logo"/>
+            <img src="https://blob.cloudcomputing.id/images/31c9654d-103f-48e3-b12b-50a8ce16543c/logo-bpjs-kesehatan-l.jpg" className="object-contain h-10 w-20" alt="Logo"/>
 
             {/* Desktop Navigation */}
             <nav className="hidden md:flex items-center gap-8">
