@@ -23,7 +23,6 @@ interface modal {
   component?: React.ReactElement;
 }
 
-
 export default function Beranda() {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [selectedModal, setSelectedModal] = useState<modal | null>(null);
