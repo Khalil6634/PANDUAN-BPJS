@@ -109,7 +109,7 @@ const InformasiLayanan = () => {
         {/* Judul Halaman */}
         <div className="mb-6">
           <h1 className="text-2xl font-extrabold text-slate-900 tracking-tight">
-            Panduan Aplikasi Mobile JKN
+            Informasi Layanan BPJS Kesehatan
           </h1>
           <p className="text-sm text-slate-500 mt-1">
             Kumpulan panduan video resmi penggunaan fitur layanan digital BPJS
